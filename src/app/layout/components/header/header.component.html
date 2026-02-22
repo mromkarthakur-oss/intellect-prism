@@ -1,0 +1,23 @@
+<header class="site-header">
+  <div class="header-inner">
+    <a routerLink="/" class="brand" aria-label="Intellect Prism home">{{ orgName }}</a>
+
+    <button
+      class="menu-toggle"
+      type="button"
+      (click)="toggleNav()"
+      [attr.aria-expanded]="isNavOpen"
+      aria-controls="primary-nav"
+      aria-label="Toggle navigation"
+    >
+      Menu
+    </button>
+
+    <app-navigation
+      [id]="'primary-nav'"
+      [links]="navLinks"
+      [isOpen]="isNavOpen"
+      (linkClick)="closeNav()"
+    ></app-navigation>
+  </div>
+</header>

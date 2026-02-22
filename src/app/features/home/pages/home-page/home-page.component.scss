@@ -1,0 +1,47 @@
+.hero {
+  padding: 5rem 0 3rem;
+  max-width: 760px;
+}
+
+.eyebrow {
+  margin: 0 0 0.75rem;
+  color: #0b5fd8;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+}
+
+h1 {
+  margin: 0;
+  color: #111827;
+  font-size: clamp(2rem, 4vw, 3.3rem);
+  line-height: 1.15;
+}
+
+.tagline {
+  margin: 1rem 0 1.25rem;
+  color: #374151;
+  font-size: 1.125rem;
+}
+
+.overview {
+  margin: 0 0 2rem;
+  color: #4b5563;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.cta {
+  display: inline-block;
+  background: #0b5fd8;
+  color: #fff;
+  padding: 0.75rem 1.1rem;
+  border-radius: 0.6rem;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.cta:hover {
+  background: #0a4fb3;
+}

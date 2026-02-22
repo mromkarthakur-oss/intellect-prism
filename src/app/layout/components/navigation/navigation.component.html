@@ -1,0 +1,11 @@
+<nav class="site-nav" [id]="id" [class.mobile-open]="isOpen">
+  <a
+    *ngFor="let link of links"
+    [routerLink]="link.path"
+    routerLinkActive="active"
+    [routerLinkActiveOptions]="{ exact: link.path === '/' }"
+    (click)="linkClick.emit()"
+  >
+    {{ link.label }}
+  </a>
+</nav>
